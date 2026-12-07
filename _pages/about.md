@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD in Mathematics @ UBO Brest
+subtitle: PhD in Mathematics @ UBO Brest @ uni-Rostock
 
 profile:
   align: right
@@ -21,7 +21,9 @@ social: true  # includes social icons at the bottom of the page
 ---
 
 I am a second-year PhD candidate in Mathematics at the [Université de Bretagne Occidentale (UBO)](https://www.univ-brest.fr), working under the guidance of [Prof. Eric Loubeau](https://www.univ-brest.fr/departement-mathematiques/fr/membre/eric-loubeau) and [Prof. Volker Branding](http://www.volker-branding.eu/). My research focuses on **Geometric Analysis**, **(pseudo-)Riemannian Geometry**, and **Mathematical General Relativity**. In particular, I am interested in 
-harmonic and biharmonic maps and critical points of new functionals. For example, I study about constructing examples of biharmonic maps of degree 1 from the 2-torus to the 2-sphere.
+harmonic and biharmonic maps and critical points of new functionals. For example, I am seeking to provide an answer as to whether there are any degree 1 maps from the 2-torus to the 2-sphere. Furthermore, I am investigating how to generalise the Cosserat model to Riemannian manifolds, that said, how to extend the elasticity model to an intrinsic formulation.
+
+
 
 I earned my MSc in Fundamental Mathematics from the [Université de Rennes](https://www.univ-rennes.fr/), where I completed my master’s thesis under the supervision of [Dr. Juan Souto](https://sites.google.com/site/jsoutoc/home), exploring classical comparison theorems in Riemannian Geometry.
 
