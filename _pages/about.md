@@ -9,19 +9,11 @@ profile:
   image: prof_pic.png
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p> 📍 LMBA - UBO </p>
-    <p> 6 Av. Victor le Gorgeu  </p> 
-    29200 Brest,  
-    France 
-
->
     <p> 📍 Institut für Mathematik - Universität Rostock, 
     <p> Ulmenstraße 69 </p>  
     18057 Rostock, 
     Germany
 
-
-    
     
 news: false  # includes a list of news items
 latest_posts: false  # includes a list of the newest posts
