@@ -20,7 +20,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-I am a second-year PhD candidate in Mathematics at the [Université de Bretagne Occidentale (UBO)](https://www.univ-brest.fr), working under the guidance of [Prof. Eric Loubeau](https://www.univ-brest.fr/departement-mathematiques/fr/membre/eric-loubeau) and [Prof. Volker Branding](http://www.volker-branding.eu/). My research focuses on **Geometric Analysis**, **(pseudo-)Riemannian Geometry**, and **Mathematical General Relativity**. In particular, I am interested in 
+I am a second-year PhD candidate in Mathematics at the [Université de Bretagne Occidentale (UBO)](https://www.univ-brest.fr) and [Universtät Rostock ]([https://www.univ-brest.fr](https://www.mathematik.uni-rostock.de/unser-institut/lehrstuehle/analysis/team/)), working under the guidance of [Prof. Eric Loubeau](https://www.univ-brest.fr/departement-mathematiques/fr/membre/eric-loubeau) and [Prof. Volker Branding](http://www.volker-branding.eu/). My research focuses on **Geometric Analysis**, **(pseudo-)Riemannian Geometry**, and **Mathematical General Relativity**. In particular, I am interested in 
 harmonic and biharmonic maps and critical points of new functionals. For example, I am seeking to provide an answer as to whether there are any degree 1 maps from the 2-torus to the 2-sphere. Furthermore, I am investigating how to generalise the Cosserat model to Riemannian manifolds, that said, how to extend the elasticity model to an intrinsic formulation.
 
 
