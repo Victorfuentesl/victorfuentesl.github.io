@@ -9,7 +9,8 @@ profile:
   image: prof_pic.png
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p> 📍 Institut für Mathematik - Universität Rostock, 
+    <p> 📍 Institut für Mathematik </p> 
+    Universität Rostock, 
     <p> Ulmenstraße 69 </p>  
     18057 Rostock, 
     Germany
